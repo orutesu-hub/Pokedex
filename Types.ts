@@ -1,12 +1,17 @@
-const types = {
-  Bug: { color: '#A8B400' },
-  Dark: { color: '#4A4A4A' },
-  Dragon: { color: '#7768AE' },
-  Electric: { color: '#F8D030' },
-  Fairy: { color: '#FDA2E1' },
-  Fire: { color: '#F07D30' },
-  Ice: { color: '#A2D8E1' },
-  Normal: { color: '#A8A878' }
-};
-
-export default types;
+export enum Type {
+  Fire = '#FF4500',
+  Water = '#1E90FF',
+  Grass = '#8DB600',
+  Flying = '#87CEEB',
+  Ghost = '#6A5ACD',
+  Ground = '#DAA520',
+  Electric = '#FFD700',
+  Ice = '#00FFFF',
+  Fighting = '#FF6347',
+  Poison = '#800080',
+  Bug = '#8B9000',
+  Normal = '#D3D3D3',
+  Rock = '#C0C0C0',
+  Fairy = '#FF69B4',
+  Steel = '#A9A9A9',
+}
